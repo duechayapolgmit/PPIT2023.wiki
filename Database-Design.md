@@ -1,0 +1,3 @@
+With the app retrieving the data from an external source in real-time, there would be no database that handles caching the location's details, as it can slow the performance of app down (via data loading). However, there will be some data storage in regards to favourites and historical data of searches locally in each user's devices.
+
+_This database approach may change in the future, as the project goes on._

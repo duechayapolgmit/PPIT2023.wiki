@@ -1,3 +1,3 @@
-With the app retrieving the data from an external source in real-time, there would be no database that handles caching the location's details, as it can slow the performance of app down (via data loading). However, there will be some data storage in regards to favourites and historical data of searches locally in each user's devices.
+With the app retrieving the data from an external source in real-time, there is no structured database that handles caching the location's details, as it can slow the performance of app down (via data loading). There is however a unstructured database for the favourites feature of the application, which utilises the `localStorage` feature of the browser. This data is, however, stored locally in each device, as the feature of cross-platform storage has not been implemented for this web application.
 
-_This database approach may change in the future, as the project goes on._
+The file stored in the `localStorage` is a JSON format, storing the id of each marker that was put into the favourites list. This file is in a string format, and is parsed on as a JSON object when it is necessary to show the favourites data.

@@ -1,5 +1,5 @@
-## The main Technologies used
-* Github - repository for storing and updating code
-* React - the language we are using to develop the web page
-* Web API - used to recieve data about parking areas and spaces
-* Firebase - might use for deployment of the web page
+As we are thinking of making the app cross-platform, the best possible solution in regards to our current ability is a React web app, which utilises the React JavaScript framework, and works best in a single web application environment from our project alone.
+
+The API that is used to retrieve the data is an open-source API from `[data.gov.ie](data.gov.ie)`, containing information about Galway City's parking spaces, including the geolocation data, name and amount of available spaces (if any) The numbers of how much space is occupied are generated randomly in the backend as there is no current real-time data of that available.
+
+When it come to project keeping, GitHub will be used for storing and updating code, as it is deemed as one of the best online distributed version control for development projects. Various functionalities will be utilised from issues, pull requests and the wiki to track the documentation of the project.
